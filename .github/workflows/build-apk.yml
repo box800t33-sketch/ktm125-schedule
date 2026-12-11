@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'KTM125_Schedule_Phone_Build.zip'
+      - 'KTM125_Schedule_Phone_Build_FIXED.zip'
       - '.github/workflows/build-apk.yml'
 
 jobs:
@@ -19,7 +19,7 @@ jobs:
       - name: Extract project
         run: |
           mkdir -p project
-          unzip -o KTM125_Schedule_Phone_Build.zip -d project
+          unzip -o KTM125_Schedule_Phone_Build_FIXED.zip -d project
           find project -name settings.gradle.kts
 
       - name: Find project
